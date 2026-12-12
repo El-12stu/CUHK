@@ -6,7 +6,9 @@
 
 | 课程 | 资料 |
 | --- | --- |
-| 课程代码 – 课程名称 | [复习资料](./courses/COURSE-CODE/) |
+| IEMS5710 | [课程资料](./courses/IEMS5710/) |
+| IEMS5722 | [课程资料](./courses/IEMS5722/) |
+| IEMS5725 | [课程资料](./courses/IEMS5725/) |
 
 ## 参与贡献
 
