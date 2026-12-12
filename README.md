@@ -1,31 +1,31 @@
-# CUHK IE Study Resources
+# CUHK IE 课程复习资料
 
-A student-led collection of revision notes and exam preparation resources for courses in the Information Engineering programme at The Chinese University of Hong Kong.
+这是由学生共同整理的香港中文大学（CUHK）信息工程（IE）课程复习资料与考试备考资源，欢迎同学们一起补充和维护。
 
-## Browse by course
+## 按课程查找
 
-| Course | Materials |
+| 课程 | 资料 |
 | --- | --- |
-| Course code – Course name | [Notes](./courses/COURSE-CODE/) |
+| 课程代码 – 课程名称 | [复习资料](./courses/COURSE-CODE/) |
 
-## Contributing
+## 参与贡献
 
-Contributions from CUHK IE students are welcome. Please:
+欢迎 CUHK IE 同学贡献资料，请注意：
 
-- Organize materials by course code and course name.
-- Add the year and semester where relevant.
-- Credit the original author and include source links.
-- Share only materials you created, have permission to share, or that are explicitly authorized for public distribution.
-- Do not upload solutions to current assessments, private student information, or restricted course materials.
+- 按课程代码和课程名称整理资料。
+- 尽可能注明学年、学期和资料适用范围。
+- 尊重原作者，注明作者并附上来源链接。
+- 仅分享自己创作、有权分享或已获准公开的资料。
+- 请勿上传正在进行的考核答案、他人隐私信息或限制传播的课程材料。
 
-## Copyright and academic integrity
+## 版权与学术诚信
 
-This repository is an independent student project and is not affiliated with or endorsed by CUHK.
+本仓库为学生自发维护的项目，与香港中文大学无隶属或官方合作关系。
 
-Course materials created by CUHK staff—including lecture notes, assignments, and examination questions—may be protected by copyright. Please obtain permission before redistributing them. Prefer original student-created summaries, revision guides, and links to officially published resources.
+教师制作的课程资料，包括讲义、作业和试题等，可能受到版权保护。未经许可请勿转载或公开分享。建议优先贡献原创笔记、复习提纲，并链接至学校官方公开资源。
 
-Please use these materials for learning and revision, and follow each course’s rules on collaboration and assessment.
+请将资料用于学习和复习，并遵守各课程关于合作、作业和考试的规定。
 
-## Disclaimer
+## 免责声明
 
-Materials are shared by students and may contain errors or become outdated. Check course announcements and official materials for the latest information.
+资料由学生整理，可能存在错误或过时内容。课程要求和考试安排请以课程公告及官方资料为准。
